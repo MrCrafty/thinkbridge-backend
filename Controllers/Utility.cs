@@ -12,7 +12,7 @@ namespace BuggyCode.Controllers
         }
         protected SQLiteConnection GetSQLiteConnection()
         {
-            string db_name = "database.db"; //ext is either .db or .sqlite3
+            string db_name = "database.db"; 
             string connectionString = $"Data Source={Path.Combine(Environment.CurrentDirectory, db_name)}";
             SQLiteConnection myDatabase = new SQLiteConnection(connectionString);
             return myDatabase;
